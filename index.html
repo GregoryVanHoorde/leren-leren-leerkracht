@@ -70,7 +70,7 @@ const leesCode=k=>{const s=k.toUpperCase().replace(/^CREO-/,'').replace(/-/g,'')
 const tel=m=>{let n=0;for(;m;m>>=1)n+=m&1;return n};
 
 $('#bij').innerHTML=bij('lees');
-const V=['Studeren spreiden','Planningsagenda gebruiken','Theorie, schema én oefeningen gebruiken','De weg vinden op Classwork','De doelenlijst gebruiken','Actief studeren','Goed samenvatten','Flashcards gebruiken','Volgorde van de aanpak','Verbeteren in BookWidgets'];
+const V=['Studeren spreiden','Haalbaar plannen','Theorie, schema én oefeningen gebruiken','De weg vinden op Classwork','De doelenlijst gebruiken','Actief studeren','Goed samenvatten','Flashcards gebruiken','Volgorde van de aanpak','Verbeteren in BookWidgets'];
 const KEY='leren-leren-codes';let L=[],sorteer='naam',om=1;
 try{const o=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(o))L=o.filter(x=>typeof x==='string'&&leesCode(x))}catch(e){}
 const bewaar=()=>{try{localStorage.setItem(KEY,JSON.stringify(L))}catch(e){}};
